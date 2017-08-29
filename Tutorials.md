@@ -6,6 +6,7 @@ Here you will find some tutorial to use our env.
 
 __First Steps__
 
+- [Install and config gcloud SDK](https://cloud.google.com/sdk/docs/quickstarts)
 - [Uploading Data](https://github.com/CTS-FGV/main/wiki/Uploading-Data)
 
 __Analytics__
