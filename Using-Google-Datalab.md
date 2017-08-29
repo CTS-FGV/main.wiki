@@ -10,7 +10,7 @@
  
 2. __Connecting to datalab__. On your local terminal type: 
 
-`datalab connect desenv-big-data-fgv-datalab`
+`datalab connect desenv-big-data-fgv-datalab --no-user-checking`
 
 3. __Accessing datalab__. The datalab should open automatically, but if it does not open, simply access through the browser: 
 
