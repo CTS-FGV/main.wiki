@@ -1,13 +1,11 @@
-# UPLOADING TO BUCKET 
-
-## How to upload a big file
+## Uploading to Bucket
 
 ### Via GSUTILS
 
-if GSUTILS is not installed, then follow these steps:
+if GSUTILS is not installed, start here:
 
-- follow these [steps](https://cloud.google.com/storage/docs/gsutil_install#deb) to install GSUTILS
-- After entering `gcloud init`, they will ask: `Do you want to configure Google Compute Engine (https://cloud.google.com/compute) settings (Y/n).`
+-  [steps](https://cloud.google.com/storage/docs/gsutil_install#deb) to install GSUTILS
+- after entering `gcloud init`, they will ask: `Do you want to configure Google Compute Engine (https://cloud.google.com/compute) settings (Y/n).`
 Just hit `n`
 
 if it is installed, just do:
